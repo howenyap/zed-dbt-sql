@@ -8,7 +8,7 @@ repository = "https://github.com/howenyap/zed-dbt-sql"
 
 [grammars.dbt_jinja]
 repository = "https://github.com/howenyap/zed-dbt-sql"
-rev = "GRAMMAR_REV"
+rev = "eca09a96ed27a6b32bfaaa0266aa2ce6164be8cb"
 path = "grammar"
 
 [language_servers.dbt-sql-lsp]
