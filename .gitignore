@@ -1,0 +1,6 @@
+target/
+grammars/
+extension.wasm
+grammar/*.wasm
+grammar/*.dylib
+grammar/node_modules/

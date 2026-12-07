@@ -1,0 +1,6 @@
+{
+  "grammars": [
+    { "name": "dbt_jinja", "camelcase": "DbtJinja", "scope": "source.dbt_jinja", "path": ".", "file-types": ["sql"] }
+  ],
+  "metadata": { "version": "0.1.0", "license": "MIT", "description": "dbt Jinja over SQL" }
+}
